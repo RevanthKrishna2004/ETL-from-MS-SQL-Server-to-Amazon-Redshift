@@ -1,8 +1,7 @@
 **ETL from MS SQL Server to Amazon Redshift**
 
-**Problem definition:\**
-Use AWS Glue to migrate data between MS Sql Server and Redshift. Then,
-use AWS DMS to do the same thing.
+**Problem definition:**
+This project demonstrates how to migrate data from an on-premises Microsoft SQL Server database into Amazon Redshift using two different AWS services. First, we use **AWS Glue** to build an ETL pipeline that extracts data from SQL Server, applies optional transformations, and loads it into Redshift. Then, we use **AWS Database Migration Service (DMS)** to perform the same migration, highlighting how DMS enables direct database-to-database replication with minimal transformation. 
 
 **Part 1: Using AWS Glue**
 
